@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "l+bSEuvanWg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\denma\\source\\repos\\DbTableEditor\\DbTableEditor\\DbTableEditor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\denma\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.8\\microsoft.extensions.dependencyinjection.9.0.8.nupkg.sha512",
+    "C:\\Users\\denma\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.8\\microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512",
+    "C:\\Users\\denma\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\denma\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.8\\microsoft.net.illink.tasks.9.0.8.nupkg.sha512",
+    "C:\\Users\\denma\\.nuget\\packages\\npgsql\\9.0.3\\npgsql.9.0.3.nupkg.sha512",
+    "C:\\Users\\denma\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\9.0.8\\microsoft.netcore.app.runtime.win-x86.9.0.8.nupkg.sha512",
+    "C:\\Users\\denma\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\9.0.8\\microsoft.windowsdesktop.app.runtime.win-x86.9.0.8.nupkg.sha512",
+    "C:\\Users\\denma\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\9.0.8\\microsoft.aspnetcore.app.runtime.win-x86.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
